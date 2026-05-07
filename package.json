@@ -1,0 +1,26 @@
+{
+  "name": "testm_1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "雅丹地貌形成过程模拟实验",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vance1852/label-01486.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vance1852/label-01486/issues"
+  },
+  "homepage": "https://github.com/vance1852/label-01486#readme",
+  "dependencies": {
+    "three": "^0.184.0",
+    "vite": "^8.0.11"
+  }
+}
